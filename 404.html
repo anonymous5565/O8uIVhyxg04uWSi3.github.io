@@ -1,72 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 Page Not Found</title>
-    <meta name="robots" content="noindex, nofollow">
-    <style>
-        body {
-            font-family: 'Arial', sans-serif;
-            background-color: #f8f9fa;
-            color: #343a40;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
-        }
-        .container {
-            max-width: 600px;
-            padding: 2rem;
-        }
-        h1 {
-            font-size: 5rem;
-            margin: 0;
-            color: #6c757d;
-        }
-        h2 {
-            margin-top: 0;
-            margin-bottom: 1.5rem;
-        }
-        p {
-            margin-bottom: 0;
-            font-size: 1.1rem;
-            line-height: 1.6;
-        }
-        .emoji {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-        }
-        #countdown {
-            font-weight: bold;
-            color: #007bff;
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <h1>404</h1>
-        <h2>Page Not Found</h2>
-        <p>We're fairly sure that page used to be here, but seems to have gone missing. We do apologise on it's behalf.</p>
-        <p>Redirecting in <span id="countdown">3</span> seconds...</p>
-    </div>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 - Page Not Found</title>
 
-    <script>
-        // Countdown and redirect
-        let seconds = 3;
-        const countdownElement = document.getElementById('countdown');
-        
-        const countdown = setInterval(() => {
-            seconds--;
-            countdownElement.textContent = seconds;
-            
-            if (seconds <= 0) {
-                clearInterval(countdown);
-                window.location.href = "https://www.tpower3.vip/";
-            }
-        }, 1000);
-    </script>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+}
+
+.error-code {
+    font-size: clamp(120px, 25vw, 250px);
+    font-weight: 900;
+    line-height: 1;
+    background: linear-gradient(180deg, #ff0000, #6e0000);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 25px rgba(255, 0, 0, 0.4));
+    animation: float 3s ease-in-out infinite;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 20px;
+    letter-spacing: 4px;
+}
+
+p {
+    color: #888;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 35px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    background: linear-gradient(180deg, #ff0000, #6e0000);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.7);
+}
+
+.line {
+    width: 100px;
+    height: 4px;
+    margin: 25px auto;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #ff0000, #6e0000);
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="error-code">404</div>
+
+    <h2>PAGE NOT FOUND</h2>
+
+    <div class="line"></div>
+
+    <p>Sorry, the page you are looking for doesn't exist or has been removed.</p>
+
+    <a href="https://www.tpower3.vip/" class="home-btn">BACK TO HOME</a>
+
+</div>
+
 </body>
 </html>
