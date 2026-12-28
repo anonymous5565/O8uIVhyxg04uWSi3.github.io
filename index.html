@@ -1,763 +1,753 @@
 <!DOCTYPE html>
 <html lang="en">
-   <head>
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1">
-      <meta name="author" content="TPower">
-      <meta name="title" content="TPower | TPower3 | TPower Malaysia">
-      <title>TPower | TPower3 | TPower Malaysia</title>
-      <meta name="description" content="TPower enjoy secure access, rewards, and exciting 4d, slots, live casino games. Use TPower3 web login or mobile app for fast, easy play!">
-      <meta name="keywords" content="tpower, tpower1, tpower2, tpower3, tpower official, tpower login, tpower register, tpower signup, tpower asia, tpower malaysia, tpower singapore, tpower thailand, tpower vietnam, tpower indonesia">
-      <meta property="og:type" content="website">
-      <meta property="og:url" content="https://www.tpower3.vip/">
-      <meta property="og:title" content="TPower | TPower3 | TPower Malaysia">
-      <meta property="og:description" content="TPower enjoy secure access, rewards, and exciting 4d, slots, live casino games. Use TPower3 web login or mobile app for fast, easy play!">
-      <meta name="robots" content="index, follow">
-      <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
-      <link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
-      <link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
-      <link rel="icon" type="image/x-icon" href="./favicon.ico">
-      <link rel="manifest" href="./favicon/site.webmanifest">
-      <link href="./style.css" rel="stylesheet">
-      <link rel="alternate" hreflang="en" href="https://www.tpower3.vip/">
-      <meta name="google-site-verification" content="mEbTTvQth8POzyz5EhIrvOPk7cdEnagGMQP1hKH-R7o" />
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TPower Official | TPower Online Gaming & Entertainment</title>
+<meta name="description" content="Discover TPower, an online gaming and entertainment platform offering slots, live casino, sportsbook, convenient payments and user-friendly services. Welcome to TPower.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.tpower3.vip/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TPower">
+<meta property="og:title" content="TPower Official | TPower Online Gaming & Entertainment">
+<meta property="og:description" content="Discover TPower, an online gaming and entertainment platform offering slots, live casino, sportsbook, convenient payments and user-friendly services. Welcome to TPower.">
+<meta property="og:url" content="https://www.tpower3.vip/">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="./favicon.ico">
+<link rel="manifest" href="./favicon/site.webmanifest">
+<meta name="google-site-verification" content="mEbTTvQth8POzyz5EhIrvOPk7cdEnagGMQP1hKH-R7o" />
+
+
+
+<style>
+:root {
+  --bg: #000000;
+  --red: #ff0000;
+  --dark-red: #6e0000;
+  --gradient: linear-gradient(180deg,#ff0000,#6e0000);
+  --card: #171717;
+  --white: #ffffff;
+  --gray: #aaaaaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* HEADER */
+
+.header {
+  width: 100%;
+  background: #000000;
+  border-bottom: 1px solid #390000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-inner {
+  max-width: 1400px;
+  height: 76px;
+  padding: 0 25px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 80px;
+  height: auto;
+  display: block;
+}
+
+.login-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  padding: 11px 30px;
+  border-radius: 7px;
+  transition: .25s;
+}
+
+.login-btn:hover {
+  filter: brightness(1.25);
+  transform: translateY(-2px);
+}
+
+/* BANNER SLIDER */
+
+.banner-wrapper {
+  max-width: 1500px;
+  padding: 20px 15px 0;
+  margin: auto;
+}
+
+.slider {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1920 / 800;
+  background: #160000;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .65s ease;
+}
+
+.slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+}
+
+.slider-arrow {
+  position: absolute;
+  z-index: 5;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0,0,0,.65);
+  color: white;
+  cursor: pointer;
+  font-size: 23px;
+}
+
+.slider-arrow.prev { left: 15px; }
+.slider-arrow.next { right: 15px; }
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 0;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  background: #555;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #ff0000;
+  box-shadow: 0 0 10px #ff0000;
+}
+
+/* CONTENT */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 55px 20px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 30px;
+  font-weight: 800;
+  background: var(--gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.section-description {
+  color: var(--gray);
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 15px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.feature-card {
+  background: var(--card);
+  padding: 28px;
+  border: 1px solid #380000;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.feature-card:hover {
+  border-color: #ff0000;
+  transform: translateY(-5px);
+}
+
+.feature-number {
+  font-size: 30px;
+  font-weight: 900;
+  color: #ff3333;
+}
+
+.feature-card h3 {
+  margin: 8px 0;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: var(--gray);
+}
+
+/* INFORMATION */
+
+.info-section {
+  background: #0b0b0b;
+  border-top: 1px solid #280000;
+  border-bottom: 1px solid #280000;
+}
+
+.info-content {
+  max-width: 1000px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+.info-content h2 {
+  color: #ff3333;
+  margin-bottom: 15px;
+}
+
+.info-content p {
+  color: #aaa;
+  margin-bottom: 15px;
+}
+
+/* FAQ */
+
+.faq-list {
+  max-width: 850px;
+  margin: 30px auto 0;
+}
+
+.faq-list details {
+  background: var(--card);
+  border: 1px solid #380000;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 12px;
+}
+
+.faq-list summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+.faq-list details[open] summary {
+  color: #ff3333;
+}
+
+.faq-list p {
+  color: #aaa;
+  font-size: 14px;
+  padding-top: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #080808;
+  border-top: 1px solid #380000;
+  padding: 35px 15px;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 15px 0;
+}
+
+.footer-links a {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.footer-links a:hover {
+  color: #ff3333;
+}
+
+.copyright {
+  font-size: 12px;
+  color: #666;
+}
+
+/* MOBILE */
+
+@media(max-width:768px) {
+  .header-inner {
+    height: 62px;
+    padding: 0 13px;
+  }
+
+  .logo img {
+    width: 80px;
+  }
+
+  .login-btn {
+    padding: 9px 19px;
+    font-size: 13px;
+  }
+
+  .banner-wrapper {
+    padding: 10px 8px 0;
+  }
+
+  .slider {
+    border-radius: 5px;
+  }
+
+  .slider-arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+  }
+
+  .slider-arrow.prev { left: 6px; }
+  .slider-arrow.next { right: 6px; }
+
+  .container {
+    padding: 35px 15px;
+  }
+
+  .section-heading {
+    font-size: 23px;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .feature-card {
+    padding: 22px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "TPower3",
-  "alternateName": "TPower3",
-  "url": "https://www.tpower3.vip/",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://www.tpower3.vip/?s={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
+  "name": "TPower",
+  "url": "https://www.tpower3.vip",
 }
 </script>
-   </head>
-   <body>
-      <div data-v-7a945193409="" id="app"></div>
-      <div data-v-7a945193409="" id="a6685618956" class="a695261691 a69531983">
-         <div data-v-7a2359685="">
-            <div data-v-7a36941561="" data-v-7a2359685="" class="bg"></div>
-            <div data-v-7a2359685="" class="container p-0 overflow-x-hidden">
-               <div data-v-7a7156162="" data-v-7a2359685="" class="navbar-height lobby">
-                  <div data-v-7a7156162="" class="navbar-container fixed-top w-100 navbar-height">
-                     <div data-v-7a7156162="" class="container h-100">
-                        <div data-v-7a7156162="" class="row align-items-center h-100 no-gutters">
-                           <div data-v-7a7156162="" class="col text-center"><a href="https://www.tpower3.vip/"><img data-v-7a7156162="" src="./layout/logo.webp" class="logo-img" alt="TPower3" width="120" height="50"></a>
-                           </div>
-                           <div data-v-7a7156162="" class="col">
-                              <div data-v-7a7156162="" class="d-flex flex-row justify-content-end align-items-center">
-                                 <div data-v-7a7156162="">
-                                    <div class="top-bar">
-                                       <a href="https://www.tpower3.vip/" class="lang-button">En</a>
-                                       <a href="https://www.tpower3.vip/cn" class="lang-button">中</a>
-                                       <a href="https://www.tpower3.vip/login" target="_blank" class="login-button">Login</a>
-                                    </div>
-                                 </div>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <div data-v-7a956141731="" data-v-7a2359685="" id="carouselExampleIndicators" data-ride="carousel" class="carousel slide banner-carousel pointer-event">
-                  <div data-v-7a956141731="" class="carousel-inner">
-                     <div data-v-7a956141731="" class="carousel-item active">
-                        <picture>
-                           <source srcset="./content/173787820045.gif" media="(max-width: 468px)">
-                           <source srcset="./content/173787820045.gif">
-                           <img data-v-7a956141731="" src="./content/173787820045.gif" class="w-100 cursor-pointer" alt="TPower3 Header" width="1280" height="400">
-                        </picture>
-                     </div>
-                  </div>
-               </div>
-               <div data-v-7a1517396="" data-v-7a2359685="">
-                  <div data-v-7a1517396="" class="balance-card text-center">
-                     <div data-v-7a1517396=""><img src="./layout/alert.gif" width="32" height="32" alt="alert"> <span class="alert">Log In Unlock All Features</span></div>
-                  </div>
-               </div>
-               <div data-v-7a1517396="" data-v-7a2359685="" class="d-flex px-3 my-3">
-                  <div data-v-7a1517396="" class="balance-card text-center">
-                     <div data-v-7a1517396="" class="nickname">VIP Member</div>
-                     <div data-v-7a1517396="" class="d-flex">
-                        <div data-v-7a1517396="" class="balance">
-                           <div data-v-7a1517396="" class="balance-name">Cash <span data-v-7a1517396="" class="myr">MYR</span></div>
-                           <div data-v-7a1517396="" class="balance-value">0.00</div>
-                        </div>
-                        <div data-v-7a1517396="" class="balance ml-3">
-                           <div data-v-7a1517396="" class="balance-name">Chips <span data-v-7a1517396="" class="myr">MYR</span></div>
-                           <div data-v-7a1517396="" class="balance-value">0.00</div>
-                        </div>
-                     </div>
-                  </div>
-                  <div data-v-7a1517396="" class="wallet-card ml-3">
-                     <span> </span>
-                     <span> </span>
-                     <span> </span>
-                     <span> </span>
-                     <div data-v-7a1517396="" class="wallet-btn">
-                        <a href="https://www.tpower3.vip/login" target="_blank" class="text-signup">
-                           <img data-v-7a1517396="" src="./layout/signup.png" alt="TPower3 signup">
-                           <div class="d-block">SignUp</div>
-                        </a>
-                     </div>
-                  </div>
-               </div>
-               <div data-v-7a05651889="" data-v-7a2359685="" class="wrap">
-                  <div data-v-7a039684165="" data-v-7a05651889="" class="filter-container type-filter">
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/info.webp" class="type-icon" alt="TPower3 info">
-                           <div data-v-7a039684165="" class="filter-text">Info</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/hot.webp" class="type-icon" alt="TPower3 Popular game">
-                           <div data-v-7a039684165="" class="filter-text">Popular</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item active">
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/all.webp" class="type-icon" alt="TPower3 all game">
-                           <div data-v-7a039684165="" class="filter-text">All</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/slot.webp" class="type-icon" alt="TPower3 slot game">
-                           <div data-v-7a039684165="" class="filter-text">Slots</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/live.webp" class="type-icon" alt="TPower3 Live game">
-                           <div data-v-7a039684165="" class="filter-text">Live</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/sports.webp" class="type-icon" alt="TPower3 Sports">
-                           <div data-v-7a039684165="" class="filter-text">Sports</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/lottery.webp" class="type-icon" alt="TPower3 Lottery">
-                           <div data-v-7a039684165="" class="filter-text">Lottery</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/fishing.webp" class="type-icon" alt="TPower3 Fishing game">
-                           <div data-v-7a039684165="" class="filter-text">Fishing</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/cockfight.webp" class="type-icon" alt="TPower3 Cockfight">
-                           <div data-v-7a039684165="" class="filter-text">Cockfight</div>
-                        </div>
-                     </div>
-                     <div data-v-7a039684165="" class="filter-item">
-                        <div data-v-7a039684165="" class="bg"></div>
-                        <div data-v-7a039684165="" class="d-flex align-items-center">
-                           <img data-v-7a039684165="" src="./layout/horseracing.webp" class="type-icon" alt="TPower3 Horse racing">
-                           <div data-v-7a039684165="" class="filter-text">Horse racing</div>
-                        </div>
-                     </div>
-                  </div>
-                  <div data-v-7a05651889="" class="row no-gutters vendor-list row-cols-3 row-cols-md-5">
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/17769120376.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/17769120376.png" width="200" height="200" class="vendor-icon" alt="TPower3 MaxBet">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/17769123271.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/17769123271.png" width="200" height="200" class="vendor-icon" alt="TPower3 MegaH5">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/17769124761.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/17769124761.png" width="200" height="200" class="vendor-icon" alt="TPower3 AESexy">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/17769126701.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/17769126701.png" width="200" height="200" class="vendor-icon" alt="TPower3 Pegasus">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/17769127378.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/17769127378.png" width="200" height="200" class="vendor-icon" alt="TPower3 AStar">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/17769127683.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/17769127683.png" width="200" height="200" class="vendor-icon" alt="TPower3 VPower">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/17769133361.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/17769133361.png" width="200" height="200" class="vendor-icon" alt="TPower3 JokerBaccarat">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691164688.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691164688.png" width="200" height="200" class="vendor-icon" alt="TPower3 Oppo">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691167974.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691167974.png" width="200" height="200" class="vendor-icon" alt="TPower3 Joker">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691171698.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691171698.png" width="200" height="200" class="vendor-icon" alt="TPower3 Obet33">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691196498.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691196498.png" width="200" height="200" class="vendor-icon" alt="TPower3 RCB988">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691205826.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691205826.png" width="200" height="200" class="vendor-icon" alt="TPower3 WBet">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691208161.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691208161.png" width="200" height="200" class="vendor-icon" alt="TPower3 SV388">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691210231.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691210231.png" width="200" height="200" class="vendor-icon" alt="TPower3 Live22">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691212570.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691212570.png" width="200" height="200" class="vendor-icon" alt="TPower3 Pussy888">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691220598.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691220598.png" width="200" height="200" class="vendor-icon" alt="TPower3 ACE333">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691222588.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691222588.png" width="200" height="200" class="vendor-icon" alt="TPower3 RichGame">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691224490.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691224490.png" width="200" height="200" class="vendor-icon" alt="TPower3 SpadeGaming">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691226280.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691226280.png" width="200" height="200" class="vendor-icon" alt="TPower3 918Kiss">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691234819.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691234819.png" width="200" height="200" class="vendor-icon" alt="TPower3 JDBfishing">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691236686.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691236686.png" width="200" height="200" class="vendor-icon" alt="TPower3 JDBslot">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691238086.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691238086.png" width="200" height="200" class="vendor-icon" alt="TPower3 AceWin">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691239752.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691239752.png" width="200" height="200" class="vendor-icon" alt="TPower3 EpicWin">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691241494.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691241494.png" width="200" height="200" class="vendor-icon" alt="TPower3 Jili">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691244049.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691244049.png" width="200" height="200" class="vendor-icon" alt="TPower3 Playtech">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691249246.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691249246.png" width="200" height="200" class="vendor-icon" alt="TPower3 Vplus">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691250727.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691250727.png" width="200" height="200" class="vendor-icon" alt="TPower3 WFgaming">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691252838.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691252838.png" width="200" height="200" class="vendor-icon" alt="TPower3 PragmaticPlaylive">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691254439.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691254439.png" width="200" height="200" class="vendor-icon" alt="TPower3 Tiger9">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691257554.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691257554.png" width="200" height="200" class="vendor-icon" alt="TPower3 UUslot">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691259265.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691259265.png" width="200" height="200" class="vendor-icon" alt="TPower3 Playtechlive">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691262730.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691262730.png" width="200" height="200" class="vendor-icon" alt="TPower3 CT855">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691264919.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691264919.png" width="200" height="200" class="vendor-icon" alt="TPower3 PragmaticPlay">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691268884.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691268884.png" width="200" height="200" class="vendor-icon" alt="TPower3 DreamGaming">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691275193.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691275193.png" width="200" height="200" class="vendor-icon" alt="TPower3 GFCgaming">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691285298.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691285298.png" width="200" height="200" class="vendor-icon" alt="TPower3 OneBX">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/1776912870100.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/1776912870100.png" width="200" height="200" class="vendor-icon" alt="TPower3 LFC888">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691288978.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691288978.png" width="200" height="200" class="vendor-icon" alt="TPower3 BWG">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691291183.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691291183.png" width="200" height="200" class="vendor-icon" alt="TPower3 4D">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691322841.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691322841.png" width="200" height="200" class="vendor-icon" alt="TPower3 WudiGaming">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691335092.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691335092.png" width="200" height="200" class="vendor-icon" alt="TPower3 Orich">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177691339388.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177691339388.png" width="200" height="200" class="vendor-icon" alt="TPower3 Fuma">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177744656452.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177744656452.png" width="200" height="200" class="vendor-icon" alt="TPower3 BeSoft">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177768551787.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177768551787.png" width="200" height="200" class="vendor-icon" alt="TPower3 M9bet">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177771447129.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177771447129.png" width="200" height="200" class="vendor-icon" alt="TPower3 qqpk">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                     <div data-v-7a05651889="" class="col p-1">
-                        <div data-v-7e6b6157="" data-v-7a05651889="">
-                           <div data-v-7e6b6157="" class="vendor-container">
-                              <div data-v-7e6b6157="" class="vendor-item mx-auto cursor-pointer">
-                                 <picture>
-                                    <source srcset="./content/177918236795.png" media="(max-width: 468px)">
-                                    <img data-v-7e6b6157="" src="./content/177918236795.png" width="200" height="200" class="vendor-icon" alt="TPower3 Choice">
-                                 </picture>
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div data-v-7a2359685=""></div>
-            <div class="container" data-v-7a96513261="">
-<h1>TPower | TPower3 | TPower Malaysia</h1>
-<p>Founded in 2018, <a href="https://www.tpower3.vip/"><b>TPower3</b></a> is a reputable online gambling platform in Malaysia. Comprehensive gaming options including slots, sports, esports, live and lottery. We have a professional team and offer 24/7 multilingual customer service. We offer a variety of deposit and withdrawal methods, and TPower offers new benefits and bonuses every month. TPower ensures the security of your information and the fairness of the game. We use SSL encryption technology.</p>
 
-<h2>🎁 Rewards & Promo</h2>
-<ul>
-<li>Daily rebates are automatically deposited into your TPower3 account</li>
-<li>Daily Top-Up Lucky Spin · Win up to RM88 Rewards</li>
-<li>Invite Friends · Earn RM18 Cash Reward</li>
-<li>Exclusive for New Members · Free RM100 Bonus</li>
-<li>Stay tuned for more promotions updates</li>
-</ul>
+</head>
 
-<h2>🚀 How to Get Started TPower3</h2>
-<p>Open a browser that supports HTML5 on your device, such as Safari, Chrome. Enter the TPower <a href="https://www.tpower3.vip/"><b>tpower3.vip</b></a> in the browser address bar and 
-go to our pages upper right corner <a href="./login" target="_blank"><b>Register</b></a> button and visit its HQ website create your TPower free account. The game will be loaded in the browser, there no need for additional download.</p>
-            </div>
-         </div>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+
+    <a href="https://www.tpower3.vip/" class="logo" aria-label="TPower Home">
+      <img src="https://storage.googleapis.com/cdn-betmonsters-com-cdn-bucket-online/bd0913744258327e65e825df8100f2a4.png"
+           alt="TPower Official Logo"
+           width="165" height="55">
+    </a>
+
+    <a href="https://www.tpower3.vip/login" class="login-btn">
+      LOGIN
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+
+  <section class="banner-wrapper"
+           aria-label="TPower Featured Banners">
+
+    <div class="slider" id="slider">
+
+      <div class="slide active">
+        <img src="./4c489be.jpg"
+             alt="TPower Latest News, Promotions and Platform Updates"
+             width="1920" height="800"
+             fetchpriority="high">
       </div>
-      <div class="footer-total-height d-block"></div>
-<div class="footer">
-         <p>© Copyright 2025 - 2026 <a href="https://www.tpower3.vip/">TPower3</a> All Rights Reserved.
-</p>
+
+      <div class="slide">
+        <img src="./13894fg.jpg"
+             alt="TPower Latest News, Promotions and Platform Updates"
+             width="1920" height="800"
+             loading="lazy">
       </div>
-   </body>
+
+      <div class="slide">
+        <img src="./8d5f845.jpg"
+             alt="TPower Latest News, Promotions and Platform Updates"
+             width="1920" height="800"
+             loading="lazy">
+      </div>
+
+      <div class="slide">
+        <img src="./39165ff.jpg"
+             alt="TPower Latest News, Promotions and Platform Updates"
+             width="1920" height="800"
+             loading="lazy">
+      </div>
+
+      <div class="slide">
+        <img src="./6ecfb3b.jpg"
+             alt="TPower Latest News, Promotions and Platform Updates"
+             width="1920" height="800"
+             loading="lazy">
+      </div>
+
+      <div class="slide">
+        <img src="./54f3ff.jpg"
+             alt="TPower Latest News, Promotions and Platform Updates"
+             width="1920" height="800"
+             loading="lazy">
+      </div>
+
+      <button class="slider-arrow prev"
+              aria-label="Previous banner"
+              type="button">&#10094;</button>
+
+      <button class="slider-arrow next"
+              aria-label="Next banner"
+              type="button">&#10095;</button>
+
+    </div>
+
+    <div class="dots" aria-label="Banner navigation">
+      <button class="dot active" aria-label="Slide 1"></button>
+      <button class="dot" aria-label="Slide 2"></button>
+      <button class="dot" aria-label="Slide 3"></button>
+<button class="dot" aria-label="Slide 4"></button>
+<button class="dot" aria-label="Slide 5"></button>
+<button class="dot" aria-label="Slide 6"></button>
+    </div>
+
+  </section>
+
+  <section class="container">
+
+    <h1 class="section-heading">
+      WELCOME TO TPower
+    </h1>
+
+    <p class="section-description">
+Welcome to TPower, your online destination for gaming and entertainment. TPower brings together a wide selection of exciting games, convenient payment methods and easy-to-use features to provide an enjoyable online experience. Explore the world of TPower and discover entertainment designed around convenience, accessibility and user experience.
+    </p>
+
+    <div class="feature-grid">
+
+      <article class="feature-card">
+        <div class="feature-number">1</div>
+        <h3>Easy Account Registration</h3>
+        <p>
+Getting started with TPower is simple and convenient. Create your account using your preferred username and password, then complete the necessary account verification to access available platform services.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-number">2</div>
+        <h3>Convenient Payment Methods</h3>
+        <p>
+ TPower offers convenient payment options, which may include online bank transfers, eWallets and USDT. Available deposit and withdrawal methods depend on the services supported by the platform.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-number">3</div>
+        <h3>Wide Selection of Online Games</h3>
+        <p>
+ Explore different entertainment options on TPower, including online slots, live casino games and sportsbook services. Discover various gaming categories in one convenient platform.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-number">4</div>
+        <h3>User-Friendly Platform</h3>
+        <p>
+ Enjoy a smooth browsing experience with TPower. Our user-friendly platform makes it easy to navigate different sections, manage your account and explore available entertainment options.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-number">5</div>
+        <h3>Simple Withdrawal Process</h3>
+        <p>
+TPower provides convenient withdrawal request options through supported payment channels. Users can manage their transactions and check the status of withdrawal requests through their accounts.
+        </p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <section class="info-section">
+    <div class="info-content">
+
+      <h2>ABOUT TPower</h2>
+
+      <p>
+TPower is an online gaming and entertainment platform designed to bring different digital entertainment experiences together in one place. From online slots and live casino games to sportsbook entertainment, TPower offers a variety of options for users to explore.
+      </p>
+
+      <p>
+At TPower, we focus on providing a convenient and user-friendly online platform. Our goal is to make account access, platform navigation and entertainment discovery simple and straightforward.
+      </p>
+
+      <p>
+TPower also supports convenient online transaction options, with available payment methods depending on platform services and account eligibility. Users can check the latest payment information through the official TPower platform.
+      </p>
+
+      <p>
+We value transparency, platform security and responsible account management. TPower maintains applicable business registration and licensing documentation, where required. Users are encouraged to review relevant company and licensing information before using the platform.
+      </p>
+
+      <p>
+Whether accessing TPower through a smartphone, tablet or desktop computer, users can enjoy a responsive browsing experience with convenient access to available platform features.
+      </p>
+
+      <p>
+Discover TPower and explore an online entertainment platform that brings gaming, convenience and digital services together.
+      </p>
+
+    </div>
+  </section>
+
+  <section class="container">
+
+    <h2 class="section-heading">
+      FREQUENTLY ASKED QUESTIONS
+    </h2>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>What is TPower?</summary>
+        <p>
+TPower is an online gaming and entertainment platform offering different gaming categories, including online slots, live casino and sportsbook services. Users can explore available entertainment options through the TPower platform.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is TPower an online gaming platform?</summary>
+        <p>
+Yes. TPower is an online gaming and entertainment platform that brings together various digital entertainment options and convenient online services.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I register for a TPower account?</summary>
+        <p>
+To join TPower, visit the official platform and complete the registration process. Enter the required account details, create your login credentials and complete any necessary verification.
+        </p>
+      </details>
+
+      <details>
+        <summary>What games can I play on TPower?</summary>
+        <p>
+TPower offers different entertainment categories, which may include online slots, live casino games and sportsbook services. Game availability and features may vary.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I access TPower on my mobile phone?</summary>
+        <p>
+ Yes. TPower is designed to support mobile phones, tablets and desktop computers. You can access the platform through a compatible web browser and enjoy a responsive browsing experience.
+        </p>
+      </details>
+
+      <details>
+        <summary>What payment methods does TPower support?</summary>
+        <p>
+TPower may support different payment options, including online bank transfers, eWallets and USDT. Available methods depend on the payment services provided by the platform.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I withdraw money from TPower?</summary>
+        <p>
+Users can submit withdrawal requests through the supported payment options available in their TPower accounts. Additional account verification may be required before a withdrawal can be processed.
+        </p>
+      </details>
+
+      <details>
+        <summary>How can I contact TPower customer support?</summary>
+        <p>
+For assistance with your TPower account, payments or platform services, visit the official contact page to find the available customer support channels.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is TPower available on desktop and mobile?</summary>
+        <p>
+Yes. TPower supports responsive website access across compatible smartphones, tablets and desktop devices.
+        </p>
+      </details>
+
+      <details>
+        <summary>Does TPower encourage responsible gaming?</summary>
+        <p>
+TPower encourages responsible gaming. Online gaming should be treated as entertainment, and users should always play responsibly, set personal limits and only participate where legally permitted.
+        </p>
+      </details>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <h2 style="color:#ff3333">TPower</h2>
+
+  <nav class="footer-links" aria-label="Footer">
+    <a href="https://www.tpower3.vip/">About Us</a>
+    <a href="https://www.tpower3.vip/login">Contact Us</a>
+    <a href="https://www.tpower3.vip/">FAQ</a>
+    <a href="https://www.tpower3.vip/">Privacy Policy</a>
+    <a href="https://www.tpower3.vip/">Terms & Conditions</a>
+  </nav>
+
+  <p class="copyright">
+    © 2026 TPower. All Rights Reserved.
+  </p>
+
+</footer>
+
+<script>
+(() => {
+  const slider = document.querySelector('#slider');
+  const slides = [...slider.querySelectorAll('.slide')];
+  const dots = [...document.querySelectorAll('.dot')];
+  const previous = slider.querySelector('.prev');
+  const next = slider.querySelector('.next');
+
+  let current = 0;
+  let timer;
+
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === current);
+      slide.setAttribute(
+        'aria-hidden',
+        i === current ? 'false' : 'true'
+      );
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('active', i === current);
+      dot.setAttribute(
+        'aria-current',
+        i === current ? 'true' : 'false'
+      );
+    });
+  }
+
+  function restart() {
+    clearInterval(timer);
+
+    if (!window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches) {
+      timer = setInterval(() => {
+        showSlide(current + 1);
+      }, 2000);
+    }
+  }
+
+  previous.addEventListener('click', () => {
+    showSlide(current - 1);
+    restart();
+  });
+
+  next.addEventListener('click', () => {
+    showSlide(current + 1);
+    restart();
+  });
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+      showSlide(index);
+      restart();
+    });
+  });
+
+  slider.addEventListener('mouseenter', () => {
+    clearInterval(timer);
+  });
+
+  slider.addEventListener('mouseleave', restart);
+
+  showSlide(0);
+  restart();
+})();
+</script>
+
+</body>
 </html>
