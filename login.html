@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -9,6 +8,130 @@
 <link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
 <link rel="manifest" href="./favicon/site.webmanifest">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.logo {
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 40px;
+}
+
+.message {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #999999;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.progress {
+    width: 100%;
+    height: 5px;
+    background: #252525;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(
+        180deg,
+        #ff0000,
+        #6e0000
+    );
+    animation: loading 5s linear forwards;
+}
+
+@keyframes loading {
+    from { width: 0%; }
+    to { width: 100%; }
+}
+
+.button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(
+        180deg,
+        #ff0000,
+        #6e0000
+    );
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <img
+        src="./logo.png"
+        alt="TPower Logo"
+        class="logo"
+    >
+
+    <p class="message">
+        You are being redirected automatically
+    </p>
+
+    <p class="description">
+        Please wait a moment...
+    </p>
+
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <a href="https://www.tpower33.com/Signup/UA0RZ4BJK" class="button">
+        CONTINUE NOW
+    </a>
+
+</div>
+
     <script>
         const normalUrls = [
             'https://www.tpweb07.com/Signup/UA0RZ4BJK',
@@ -36,25 +159,6 @@
         }
         window.onload = detectIPAndRedirect;
     </script>
-</head>
-<body>
-    <div class="redirect-container">
-        <h1>Redirecting / 正在跳转</h1>
-        <div class="spinner"></div>
-        
-        <div class="message-group english">
-            <p>You are being redirected automatically</p>
-            <p>Please wait a moment...</p>
-        </div>
-        
-        <div class="message-group chinese">
-            <p>您即将被自动跳转</p>
-            <p>请稍候片刻...</p>
-        </div>
-        
-        <a href="https://www.tpower33.com/Signup/UA0RZ4BJK" class="redirect-button">
-            Click here if not redirected / 若未跳转请点击这里
-        </a>
-    </div>
+
 </body>
 </html>
