@@ -1,17 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Login</title>
-    <meta name="title" content="Login">
-    <meta name="description" content="Login">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
-     <link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
-     <link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
-     <link rel="icon" type="image/x-icon" href="./favicon.ico">
-     <link rel="manifest" href="./favicon/site.webmanifest">
-     <meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redirecting...</title>
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="./favicon.ico">
+<link rel="manifest" href="./favicon/site.webmanifest">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000000;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    padding: 40px 25px;
+    background: #101010;
+    border: 1px solid #292929;
+    border-radius: 18px;
+    box-shadow: 0 0 35px rgba(255, 0, 0, 0.12);
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.desc {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.progress {
+    height: 5px;
+    width: 100%;
+    background: #292929;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(180deg, #ff0000, #6e0000);
+    animation: loading 3s linear forwards;
+}
+
+@keyframes loading {
+    to {
+        width: 100%;
+    }
+}
+
+.countdown {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.countdown span {
+    color: #ff2222;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn {
+    display: block;
+    margin-top: 25px;
+    padding: 14px;
+    border-radius: 9px;
+    color: white;
+    text-decoration: none;
+    background: linear-gradient(180deg, #ff0000, #6e0000);
+    font-size: 15px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    opacity: .8;
+    transform: translateY(-2px);
+}
+
+.footer {
+    margin-top: 25px;
+    color: #555;
+    font-size: 11px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="./logo.png" alt="TPower">
+    </div>
+
+    <h2>Redirecting...</h2>
+
+    <p class="desc">
+        Please wait while we prepare your destination.
+    </p>
+
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <p class="countdown">
+        Redirecting in <span id="time">3</span> seconds
+    </p>
+
+    <a href="https://www.tpower33.com/Signup/UA0RZ4BJK" class="btn" id="jump">
+        Continue Now →
+    </a>
+
+    <div class="footer">
+        © 2026 TPower. All Rights Reserved
+    </div>
+
+</div>
+
     <script>
         const normalUrls = [
             'https://www.tpower10.com/Signup/UA0RZ4BJK',
@@ -39,25 +182,6 @@
         }
         window.onload = detectIPAndRedirect;
     </script>
-</head>
-<body>
-    <div class="redirect-container">
-        <h1>Redirecting / 正在跳转</h1>
-        <div class="spinner"></div>
-        
-        <div class="message-group english">
-            <p>You are being redirected automatically</p>
-            <p>Please wait a moment...</p>
-        </div>
-        
-        <div class="message-group chinese">
-            <p>您即将被自动跳转</p>
-            <p>请稍候片刻...</p>
-        </div>
-        
-        <a href="https://www.tpower33.com/Signup/UA0RZ4BJK" class="redirect-button">
-            Click here if not redirected / 若未跳转请点击这里
-        </a>
-    </div>
+
 </body>
 </html>
